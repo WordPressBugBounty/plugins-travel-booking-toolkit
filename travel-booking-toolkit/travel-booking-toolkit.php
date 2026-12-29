@@ -15,17 +15,17 @@
  * Plugin Name:       Travel Booking Toolkit
  * Plugin URI:        https://wordpress.org/plugins/travel-booking-toolkit/
  * Description:       Travel Booking Toolkit allows you to add extra functionality to the Customizer, Widgets Section in your WordPress admin area.
- * Version:           1.2.7
+ * Version:           1.2.8
  * Author:            wptravelengine
  * Author URI:        https://wptravelengine.com
  * License:           GPL-2.0+
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain:       travel-booking-toolkit
  * Domain Path:       /languages
- * Tested up to:      6.9
+ * Tested up to:      7.2
  * Requires at least: 5.0
  *
- * WTE Tested up to: 5.7
+ * WTE Tested up to: 6.9.5
  * WTE requires at least: 4.3.0
  */
 
@@ -39,8 +39,8 @@ if ( ! defined( 'WPINC' ) ) {
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define( 'TBT_VERSION', '1.2.7' );
-define( 'TBT_BASE_PATH', dirname( __FILE__ ) );
+define( 'TBT_VERSION', '1.2.8' );
+define( 'TBT_BASE_PATH', __DIR__ );
 define( 'TBT_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'TBT_FILE_URL', rtrim( plugin_dir_url( __FILE__ ), '/' ) );
 
@@ -85,6 +85,5 @@ function run_travel_booking_toolkit() {
 
 	$plugin = new Travel_Booking_Toolkit();
 	$plugin->run();
-
 }
 run_travel_booking_toolkit();

@@ -2,14 +2,14 @@
 Contributors: wptravelengine
 Donate link: https://wptravelengine.com
 Tags: tour booking, Tour Operator, travel, travel agency, Travel booking
-Requires at least: 4.4.0
-Tested up to: 6.9
+Requires at least: 5.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.7
+Stable tag: 1.2.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-The Travel Booking Toolkit plugin works with the WP Travel Engine. It adds special widgets to the Travel Booking theme, making creating travel websites easier and smoother.
+Works with WP Travel Engine to add special widgets and Customizer sections to the Travel Booking theme, making travel websites easier to build.
 
 == Description ==
 
@@ -23,11 +23,7 @@ To make the most of this plugin, you must install and activate both the Travel B
 
 The Travel Booking theme is a free travel WordPress theme for creating travel and tour booking websites.
 
-With over 1,000 active installations, the Travel Booking theme is one of travel and tour agencies' most used and trusted themes in creating travel booking websites.
-
 Using this theme, you can add trips, destinations, and trip types, feature travel activities, highlight specialties, and allow visitors to book trips through the website.
-
-The Travel Booking theme is also compatible with the [WP Travel Engine plugin](https://wptravelengine.com/?utm_source=wp.org&utm_medium=travel_booking_toolkit&utm_campaign=wp_profile), which gives you even more features and flexibility for creating your travel booking website.
 
 [CHECK THE DEMO OF THE TRAVEL BOOKING THEME](https://wptravelenginedemo.com/travel-booking/?utm_source=wp.org&utm_medium=travel_booking_toolkit&utm_campaign=wp_profile)
 
@@ -69,8 +65,6 @@ You can easily place images and text on your site using the WP Travel Engine: Im
 
 Customize your travel booking website to match your branding and showcase essential information to your visitors.
 
-Use the following customizable sections to create a website that is both visually appealing and informative:
-
 1. **Banner Section**
 You can introduce your website and services with a bold and eye-catching banner.
 
@@ -105,9 +99,7 @@ You can share travel tips, stories, and inspiration to keep visitors coming back
 
 WP Travel Engine is a WordPress plugin that you can use to create travel booking websites that are optimized for search engines.
 
-With over 10,000 active installations and 145+ reviews with an average rating of 4.8 out of 5, WP Travel Engine is one of the most popular and trusted travel and tour booking plugins available.
-
-WP Travel Engine has all the tools you need to create a successful travel booking website, from creating complete itineraries to collecting customer payments.
+With over 20,000 active installations and 550+ reviews with an average rating of 4.9 out of 5, WP Travel Engine is one of the most popular and trusted travel and tour booking plugins available.
 
 [CHECK THE DEMO OF THE WP TRAVEL ENGINE](https://wptravelenginedemo.com/travel-booking/?utm_source=wp.org&utm_medium=travel_booking_toolkit&utm_campaign=wp_profile)
 
@@ -120,8 +112,6 @@ WP Travel Engine has all the tools you need to create a successful travel bookin
 ### EXTEND FEATURES WITH ADD-ONS
 
 WP Travel Engine plugin offers many add-ons to enhance your website's functionalities and provide a smooth booking experience to your guests.
-
-Explore the features to see why it is arguably the most effective travel and tour booking plugin for WordPress.
 
 ### USER EXPERIENCE
 
@@ -185,11 +175,11 @@ WP Travel Engine [supports all the payment gateways](https://woocommerce.com/pro
 
 * **[Stripe Payment Gateway](https://wptravelengine.com/plugins/stripe-payment-gateway/?utm_source=wp.org&utm_medium=travel_agency_companion&utm_campaign=wp_profile)** (International)
 
-* **[Paypal Express Checkout Paymwnt Gateway](https://wptravelengine.com/plugins/paypal-express-checkout-payment-gateway/?utm_source=wp.org&utm_medium=travel_agency_companion&utm_campaign=wp_profile)** (International)
+* **[Paypal Express Checkout Payment Gateway](https://wptravelengine.com/plugins/paypal-express-checkout-payment-gateway/?utm_source=wp.org&utm_medium=travel_agency_companion&utm_campaign=wp_profile)** (International)
 
-* **[Authorize.net Payment Gateway](https://wptravelengine.com/plugins/payfast-payment-gateway/?utm_source=wp.org&utm_medium=travel_agency_companion&utm_campaign=wp_profile)**(International)
+* **[Authorize.net Payment Gateway](https://wptravelengine.com/plugins/authorize-net-payment-gateway/?utm_source=wp.org&utm_medium=travel_agency_companion&utm_campaign=wp_profile)**(International)
 
-* **[PayFast Paymwnt Gateway](https://wptravelengine.com/plugins/payfast-payment-gateway/?utm_source=wp.org&utm_medium=travel_agency_companion&utm_campaign=wp_profile)** (South Africa)
+* **[PayFast Payment Gateway](https://wptravelengine.com/plugins/payfast-payment-gateway/?utm_source=wp.org&utm_medium=travel_agency_companion&utm_campaign=wp_profile)** (South Africa)
 
 * **[Himalayan Bank Payment Gateway](https://wptravelengine.com/plugins/himalayan-bank-payment-gateway/?utm_source=wp.org&utm_medium=travel_agency_companion&utm_campaign=wp_profile)** (Nepal)
 
@@ -261,8 +251,6 @@ WP Travel Engine also supports **PayPal Standard**, **Book Now Pay Later**, **Di
 
 WP Travel Engine is compatible with travel schema markup (JSON-LD format), aiding search engines in better understanding your website content. It transforms unstructured data into structured, enhancing the efficiency of search engine crawlers on your site and boosting organic visibility and ranking.
 
-By meeting the criteria of the Schema Markup Validator Test and Rich Schema Test, WP Travel Engine provides your website with a competitive edge in SEO.
-
 **Translation Ready**
 The plugin is fully prepared for translation, allowing you to convert your website into any language you desire.
 
@@ -272,8 +260,6 @@ WP Travel Engine is compatible with WPML and Polylang, the two most popular mult
 ### GUTENBERG BLOCKS
 
 WP Travel Engine provides six blocks for Gutenberg in the core plugin.
-
-The blocks included are:
 
 * **Trips** — You can showcase trips based on specific conditions (featured, latest, on sales, and custom selection) and have the option to select from layouts and additional filters.
 
@@ -296,8 +282,6 @@ CREATING SINGLE TRIP PAGES WITH WP TRAVEL ENGINE ELEMENTOR
 [youtube https://www.youtube.com/watch?v=83Kt97bfMPU]
 
 The [WP Travel Engine - Elementor Widgets plugin](https://wordpress.org/plugins/wte-elementor-widgets/?utm_source=wp.org&utm_medium=travel_agency_companion&utm_campaign=wp_profile) is designed for travel booking website owners and requires WP Travel Engine to be installed and activated. It is also compatible with most WordPress themes.
-
-The plugin provides a variety of Elementor widgets that can be used to create custom travel content, such as tour listings, destination guides, and booking forms, which are easy to use and customizable to match the look and feel of your travel booking website.
 
 ### USEFUL LINKS
 
@@ -339,197 +323,9 @@ WP Travel Engine support for travel schema markup in JSON-LD format. This schema
 
 == Changelog ==
 
-= 1.2.7 =
-Released on: 22nd April, 2026
-
-* Fixed: Resolved an issue where multiple active themes could conflict in the customizer by adding a validation flag.
-
-= 1.2.6 =
-Released on: 6th January, 2026
-
-* Compatibility Updates
-* Updated fontawesome to 6.4.2 version.
-
-= 1.2.5 =
-Released on: 31st July, 2025
-
-* Compatibility Updates
-
-= 1.2.4 =
-Released on: 30th July, 2024
-
-* Compatibility Updates
-
-
-= 1.2.3 =
-Released on: 15th April, 2024
-
-* Compatibility Updates
-
-= 1.2.2 =
-Released on: 7th June, 2023
-* Fix: Added missing translation.
-
-= 1.2.1 =
-Released on: 2nd May, 2023
-
-* Compatibility Updates
-
-= 1.2.0 =
-Released on: 1st December, 2022
-* Footer customizer text changed.
-* Compatibility update for WTE Trip widgets section on homepage
-* Minor bug fixes.
-
-= 1.1.11 =
-Released on: 14th September, 2022
-
-* Compatibility update for WTE Plugin
-* Minor bug fixes.
-
-= 1.1.10 =
-Released on: 10th August, 2022
-
-* Compatibility update for themes
-* Minor bug fixes.
-
-= 1.1.9 =
-
-Released on: 1st August, 2022
-
-* Compatibility update for themes
-* Compatibility update for WP 5.9.
-* Minor bug fixes.
-
-= 1.1.8 =
-
-Released on: 10th June, 2021
-
-Fixes:
-* Compatibility update for WP Travel Engine and Fixed Departure Dates.
-* Minor bug fixes.
-
-= 1.1.7 =
-
-Released on: 3rd June, 2021
-
-Fixes:
-
-* Compatibility update for WP Travel Engine 5.0.
-* Minor bug fixes.
-
-= 1.1.5 =
-
-Released on: 19th August, 2020
-
-Fixes:
-
-* Compatibility testing for WordPress 5.5.
-* Group Discount issue fixes in Deals, Featured and Popular sections.
-* Minor bug fixes.
-
-= 1.1.4 =
-
-Released on: 3rd July, 2020
-
-Fixes:
-
-* Compatibility added for Currency Converter addon.
-* Minor bug fixes.
-
-= 1.1.3 =
-
-Released on: 18th June, 2020
-
-Enhancements:
-
-* Compatibility added for Trip Fixed Starting Dates 2.0.
-* Compatibility added for WP Travel Engine 4.0.
-
-Fixes:
-
-* Markup updated for Deals, Popular, and Featured section.
-* Minor bug fixes.
-
-= 1.1.2 =
-
-Released on: 2nd April, 2020
-
-Enhancements:
-
-* Compatibility testing for WordPress 5.4
-
-Fixes:
-
-* Markup updated for Deals, Popular, and Featured section.
-* Minor bug fixes.
-
-= 1.1.1 =
-
-Released on: 18th February, 2020
-
-Fixes:
-
-* Trip Review compatible in featured trip, popular and deals section.
-* Minor bug fixes.
-
-= 1.1.0 =
-
-Released on: 15th November, 2019
-
-Fixes:
-
-* Fixed JS error in Customizer.
-* Minor bug fixes.
-
-= 1.0.9 =
-
-Released on: 12th November, 2019
-
-Enhancements:
-
-* Days/Nights String translation issue fixed
-* Compatibility testing WordPress 5.3.
-
-= 1.0.8 =
-
-Released on: 16th October, 2019
-
-Enhancements:
-
-* Filtering Days in singular or plural form
-* Posts date format specified to the default date_format option
-
-= 1.0.7 =
-* Featured Section issue fixed
-
-= 1.0.6 =
-* WP Travel Engine Compatible
-* Theme Compatible
-
-= 1.0.5 =
-* Contact Widget issue fixed
-
-= 1.0.4 =
-* Code updated to control departure dates in homepage.
-* Added Anchor link target in call-to-action, client-logo, category list, icon-text widget & Recent Post widgets
-* Fixed multiple widgets repeater conflicts in call to action, client logo widget
-* Js defer
-* Added filters for all the widgets
-* Customizer About Us Section issue fixed
-* Loading js assets in footer
-* Images optimized for Lazy Loading
-* Fontawesome 5.6.3 updated
-
-= 1.0.3 =
-* Some design issues fixed
-
-= 1.0.2 =
-* Slug to Id Conversion
-
-= 1.0.1 =
-* More Sections Added
-* More Widgets Added
-
-= 1.0.0 =
-* Initial Version
+= 1.2.8 - 29th December, 2026 =
+* Improved: Compatibility with WordPress 7.2 and WP Travel Engine 6.9.5.
+* Improved: Added a thumbnail size option to the Recent Posts widget.
+* Security: Fixed a stored Cross-Site Scripting (XSS) vulnerability in the Contact widget and Customizer repeater fields.
+
+[See changelog for all versions](https://plugins.svn.wordpress.org/travel-booking-toolkit/trunk/changelog.txt).

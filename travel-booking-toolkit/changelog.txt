@@ -1,0 +1,124 @@
+== Changelog ==
+
+= 1.2.8 - 29th December, 2026 =
+* Improved: Compatibility with WordPress 7.2 and WP Travel Engine 6.9.5.
+* Improved: Added a thumbnail size option to the Recent Posts widget.
+* Security: Fixed a stored Cross-Site Scripting (XSS) vulnerability in the Contact widget and Customizer repeater fields.
+
+= 1.2.7 - 22nd April, 2026 =
+* Fixed: Resolved an issue where multiple active themes could conflict in the customizer by adding a validation flag.
+
+= 1.2.6 - 6th January, 2026 =
+* Compatibility Updates.
+* Updated fontawesome to 6.4.2 version.
+
+= 1.2.5 - 31st July, 2025 =
+* Compatibility Updates.
+
+= 1.2.4 - 30th July, 2024 =
+* Compatibility Updates.
+
+= 1.2.3 - 15th April, 2024 =
+* Compatibility Updates.
+
+= 1.2.2 - 7th June, 2023 =
+* Fixed: Added missing translation.
+
+= 1.2.1 - 2nd May, 2023 =
+* Compatibility Updates.
+
+= 1.2.0 - 1st December, 2022 =
+* Footer customizer text changed.
+* Compatibility update for WTE Trip widgets section on homepage.
+* Minor bug fixes.
+
+= 1.1.11 - 14th September, 2022 =
+* Compatibility update for WTE Plugin.
+* Minor bug fixes.
+
+= 1.1.10 - 10th August, 2022 =
+* Compatibility update for themes.
+* Minor bug fixes.
+
+= 1.1.9 - 1st August, 2022 =
+* Compatibility update for themes.
+* Compatibility update for WP 5.9.
+* Minor bug fixes.
+
+= 1.1.8 - 10th June, 2021 =
+* Fixed: Compatibility update for WP Travel Engine and Fixed Departure Dates.
+* Fixed: Minor bug fixes.
+
+= 1.1.7 - 3rd June, 2021 =
+* Fixed: Compatibility update for WP Travel Engine 5.0.
+* Fixed: Minor bug fixes.
+
+= 1.1.5 - 19th August, 2020 =
+* Fixed: Compatibility testing for WordPress 5.5.
+* Fixed: Group Discount issue fixes in Deals, Featured and Popular sections.
+* Fixed: Minor bug fixes.
+
+= 1.1.4 - 3rd July, 2020 =
+* Fixed: Compatibility added for Currency Converter addon.
+* Fixed: Minor bug fixes.
+
+= 1.1.3 - 18th June, 2020 =
+* Enhancement: Compatibility added for Trip Fixed Starting Dates 2.0.
+* Enhancement: Compatibility added for WP Travel Engine 4.0.
+* Fixed: Markup updated for Deals, Popular, and Featured section.
+* Fixed: Minor bug fixes.
+
+= 1.1.2 - 2nd April, 2020 =
+* Enhancement: Compatibility testing for WordPress 5.4.
+* Fixed: Markup updated for Deals, Popular, and Featured section.
+* Fixed: Minor bug fixes.
+
+= 1.1.1 - 18th February, 2020 =
+* Fixed: Trip Review compatible in featured trip, popular and deals section.
+* Fixed: Minor bug fixes.
+
+= 1.1.0 - 15th November, 2019 =
+* Fixed: JS error in Customizer.
+* Fixed: Minor bug fixes.
+
+= 1.0.9 - 12th November, 2019 =
+* Enhancement: Days/Nights String translation issue fixed.
+* Enhancement: Compatibility testing WordPress 5.3.
+
+= 1.0.8 - 16th October, 2019 =
+* Enhancement: Filtering Days in singular or plural form.
+* Enhancement: Posts date format specified to the default date_format option.
+
+= 1.0.7 =
+* Featured Section issue fixed.
+
+= 1.0.6 =
+* WP Travel Engine Compatible.
+* Theme Compatible.
+
+= 1.0.5 =
+* Contact Widget issue fixed.
+
+= 1.0.4 =
+* Code updated to control departure dates in homepage.
+* Added Anchor link target in call-to-action, client-logo, category list, icon-text widget & Recent Post widgets.
+* Fixed multiple widgets repeater conflicts in call to action, client logo widget.
+* Js defer.
+* Added filters for all the widgets.
+* Customizer About Us Section issue fixed.
+* Loading js assets in footer.
+* Images optimized for Lazy Loading.
+* Fontawesome 5.6.3 updated.
+
+= 1.0.3 =
+* Some design issues fixed.
+
+= 1.0.2 =
+* Slug to Id Conversion.
+
+= 1.0.1 =
+* More Sections Added.
+* More Widgets Added.
+
+= 1.0.0 =
+* Initial Version.

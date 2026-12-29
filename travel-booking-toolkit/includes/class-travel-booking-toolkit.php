@@ -78,7 +78,6 @@ class Travel_Booking_Toolkit {
 		$this->set_locale();
 		$this->define_admin_hooks();
 		$this->define_public_hooks();
-
 	}
 
 	/**
@@ -103,35 +102,35 @@ class Travel_Booking_Toolkit {
 		 * The class responsible for orchestrating the actions and filters of the
 		 * core plugin.
 		 */
-		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/class-travel-booking-toolkit-loader.php';
+		require_once plugin_dir_path( __DIR__ ) . 'includes/class-travel-booking-toolkit-loader.php';
 
 		/**
 		 * The class responsible for defining internationalization functionality
 		 * of the plugin.
 		 */
-		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/class-travel-booking-toolkit-i18n.php';
+		require_once plugin_dir_path( __DIR__ ) . 'includes/class-travel-booking-toolkit-i18n.php';
 
 		/**
 		 * The class responsible for defining all actions that occur in the admin area.
 		 */
-		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'admin/class-travel-booking-toolkit-admin.php';
+		require_once plugin_dir_path( __DIR__ ) . 'admin/class-travel-booking-toolkit-admin.php';
 
 		/**
 		 * The class responsible for defining all actions that occur in the public-facing
 		 * side of the site.
 		 */
-		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'public/class-travel-booking-toolkit-public.php';
+		require_once plugin_dir_path( __DIR__ ) . 'public/class-travel-booking-toolkit-public.php';
 
 		/**
 		 * The class responsible for defining all the dummy posts
 		 */
 		require_once TBT_BASE_PATH . '/includes/class-travel-booking-toolkit-dummy-array.php';
-		
+
 		/**
 		 * The class responsible for defining all actions that occur in the public-facing
 		 * side of the site.
 		 */
-		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/class-travel-booking-toolkit-functions.php';
+		require_once plugin_dir_path( __DIR__ ) . 'includes/class-travel-booking-toolkit-functions.php';
 
 		/**
 		 * The class responsible for defining customizer sections
@@ -146,57 +145,56 @@ class Travel_Booking_Toolkit {
 		$current_theme = wp_get_theme();
 
 		// Added common controls.
-		require_once  plugin_dir_path( dirname( __FILE__ ) ) . 'includes/customize-controls/customize-controls.php';
-		
+		require_once plugin_dir_path( __DIR__ ) . 'includes/customize-controls/customize-controls.php';
+
 		if ( 'travel-muni' === $current_theme->get( 'TextDomain' ) ) {
-			require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/travel-muni/partials.php';
-			require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/travel-muni/demo-content.php';
-			require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/travel-muni/helpers.php';
-			require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/travel-muni/customizer-settings.php';
+			require_once plugin_dir_path( __DIR__ ) . 'includes/travel-muni/partials.php';
+			require_once plugin_dir_path( __DIR__ ) . 'includes/travel-muni/demo-content.php';
+			require_once plugin_dir_path( __DIR__ ) . 'includes/travel-muni/helpers.php';
+			require_once plugin_dir_path( __DIR__ ) . 'includes/travel-muni/customizer-settings.php';
 		} else {
 			/**
 			 * Icon Text Widget
 			 */
-			require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/widgets/widget-icon-text.php';
+			require_once plugin_dir_path( __DIR__ ) . 'includes/widgets/widget-icon-text.php';
 
 			/**
 			 * Call to Action Widget
 			 */
-			require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/widgets/widget-cta.php';
+			require_once plugin_dir_path( __DIR__ ) . 'includes/widgets/widget-cta.php';
 
 			/**
 			 * Client logo Widget
 			 */
-			require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/widgets/widget-client-logo.php';
+			require_once plugin_dir_path( __DIR__ ) . 'includes/widgets/widget-client-logo.php';
 
 			/**
 			 * Recent Posts Widget
 			 */
-			require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/widgets/widget-recent-posts.php';
+			require_once plugin_dir_path( __DIR__ ) . 'includes/widgets/widget-recent-posts.php';
 
 			/**
 			 * Contact Widget
 			 */
-			require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/widgets/widget-contact.php';
+			require_once plugin_dir_path( __DIR__ ) . 'includes/widgets/widget-contact.php';
 
 			/**
 			 * Image Text Widget
 			 */
-			require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/widgets/widget-image-text.php';
+			require_once plugin_dir_path( __DIR__ ) . 'includes/widgets/widget-image-text.php';
 
 			/**
 			 * Taxonomy List Widget
 			 */
-			require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/widgets/widget-taxonomy-list.php';
+			require_once plugin_dir_path( __DIR__ ) . 'includes/widgets/widget-taxonomy-list.php';
 			/**
 			 * The class responsible for defining all actions that occur in the public-facing
 			 * side of the site.
 			 */
-			require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/class-travel-booking-toolkit-customizer.php';
+			require_once plugin_dir_path( __DIR__ ) . 'includes/class-travel-booking-toolkit-customizer.php';
 		}
-		
-		$this->loader = new Travel_Booking_Toolkit_Loader();
 
+		$this->loader = new Travel_Booking_Toolkit_Loader();
 	}
 
 	/**
@@ -213,7 +211,6 @@ class Travel_Booking_Toolkit {
 		$plugin_i18n = new Travel_Booking_Toolkit_i18n();
 
 		$this->loader->add_action( 'plugins_loaded', $plugin_i18n, 'load_plugin_textdomain' );
-
 	}
 
 	/**
@@ -231,8 +228,8 @@ class Travel_Booking_Toolkit {
 		$this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'enqueue_scripts' );
 		$this->loader->add_action( 'admin_print_footer_scripts', $plugin_admin, 'travel_booking_toolkit_client_logo_template' );
 		$this->loader->add_action( 'admin_print_footer_scripts', $plugin_admin, 'travel_booking_toolkit_icon_list_enqueue' );
-    	$this->loader->add_action( 'admin_notices', $plugin_admin, 'travel_booking_toolkit_premium_addons_activate_notice' );
-    	$this->loader->add_action( 'admin_init', $plugin_admin,'travel_booking_toolkit_premium_addons_activate_notice_ignore' );
+		$this->loader->add_action( 'admin_notices', $plugin_admin, 'travel_booking_toolkit_premium_addons_activate_notice' );
+		$this->loader->add_action( 'admin_init', $plugin_admin, 'travel_booking_toolkit_premium_addons_activate_notice_ignore' );
 	}
 
 	/**
@@ -250,7 +247,6 @@ class Travel_Booking_Toolkit {
 		$this->loader->add_action( 'wp_enqueue_scripts', $plugin_public, 'enqueue_scripts' );
 		$this->loader->add_filter( 'script_loader_tag', $plugin_public, 'travel_booking_toolkit_js_defer_files', 10 );
 		// $this->loader->add_filter( 'tbt_home_sections', $plugin_public, 'front_page_sections' );
-
 	}
 
 	/**

@@ -30,7 +30,5 @@ class Travel_Booking_Toolkit_Activator {
 	 * @since    1.0.0
 	 */
 	public static function activate() {
-
 	}
-
 }

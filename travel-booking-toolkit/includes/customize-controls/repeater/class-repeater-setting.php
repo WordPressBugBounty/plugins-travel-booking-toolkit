@@ -1,9 +1,9 @@
 <?php
 /**
  * Travel Booking Toolkit Repeater Customizer Setting.
- * 
+ *
  * @package Travel_Booking_Toolkit
-*/
+ */
 
 // Exit if accessed directly.
 if ( ! defined( 'ABSPATH' ) ) {
@@ -26,7 +26,7 @@ if ( ! class_exists( 'Travel_Booking_Toolkit_Repeater_Setting' ) ) {
 		 * @param WP_Customize_Manager $manager The WordPress WP_Customize_Manager object.
 		 * @param string               $id       A specific ID of the setting. Can be a theme mod or option name.
 		 * @param array                $args     Setting arguments.
-        */
+		 */
 		public function __construct( $manager, $id, $args = array() ) {
 			parent::__construct( $manager, $id, $args );
 
@@ -39,7 +39,7 @@ if ( ! class_exists( 'Travel_Booking_Toolkit_Repeater_Setting' ) ) {
 		 *
 		 * @access public
 		 * @return mixed The value.
-        */
+		 */
 		public function value() {
 			$value = parent::value();
 			if ( ! is_array( $value ) ) {
@@ -54,9 +54,9 @@ if ( ! class_exists( 'Travel_Booking_Toolkit_Repeater_Setting' ) ) {
 		 * @access public
 		 * @param string $value URL Encoded JSON Value.
 		 * @return array
-        */
-		public static function sanitize_repeater_setting( $value ){            
-            if ( ! is_array( $value ) ) {
+		 */
+		public static function sanitize_repeater_setting( $value ) {
+			if ( ! is_array( $value ) ) {
 				$value = json_decode( urldecode( $value ) );
 			}
 			$sanitized = ( empty( $value ) || ! is_array( $value ) ) ? array() : $value;
@@ -73,7 +73,7 @@ if ( ! class_exists( 'Travel_Booking_Toolkit_Repeater_Setting' ) ) {
 			// Reindex array.
 			$sanitized = array_values( $sanitized );
 
-			return $sanitized;            
-		}                
+			return $sanitized;
+		}
 	}
 }

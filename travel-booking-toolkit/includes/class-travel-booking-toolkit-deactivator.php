@@ -30,7 +30,5 @@ class Travel_Booking_Toolkit_Deactivator {
 	 * @since    1.0.0
 	 */
 	public static function deactivate() {
-
 	}
-
 }

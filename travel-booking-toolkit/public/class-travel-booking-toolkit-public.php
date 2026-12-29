@@ -44,14 +44,13 @@ class Travel_Booking_Toolkit_Public {
 	 * Initialize the class and set its properties.
 	 *
 	 * @since    1.0.0
-	 * @param      string    $plugin_name       The name of the plugin.
-	 * @param      string    $version    The version of this plugin.
+	 * @param      string $plugin_name       The name of the plugin.
+	 * @param      string $version    The version of this plugin.
 	 */
 	public function __construct( $plugin_name, $version ) {
 
 		$this->plugin_name = $plugin_name;
-		$this->version = TBT_VERSION;
-
+		$this->version     = TBT_VERSION;
 	}
 
 	/**
@@ -74,7 +73,6 @@ class Travel_Booking_Toolkit_Public {
 		 */
 
 		wp_enqueue_style( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'css/travel-booking-toolkit-public' . $suffix . '.css', array(), $this->version, 'all' );
-
 	}
 
 	/**
@@ -96,45 +94,45 @@ class Travel_Booking_Toolkit_Public {
 		 */
 		wp_enqueue_script( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'js/travel-booking-toolkit-public.min.js', array( 'jquery' ), $this->version, true );
 
-		$all = apply_filters('tbt_all_enqueue',true);
-		if($all == true)
-		{
+		$all = apply_filters( 'tbt_all_enqueue', true );
+		if ( $all == true ) {
 			wp_enqueue_script( 'all', plugin_dir_url( __FILE__ ) . 'js/fontawesome/all.min.js', array(), '6.4.2', true );
 		}
 
-		$shims = apply_filters('tbt_shims_enqueue',true);
-		if($shims == true)
-		{
+		$shims = apply_filters( 'tbt_shims_enqueue', true );
+		if ( $shims == true ) {
 			wp_enqueue_script( 'v4-shims', plugin_dir_url( __FILE__ ) . 'js/fontawesome/v4-shims.min.js', array(), '6.4.2', true );
 		}
-
-
 	}
 
-	function travel_booking_toolkit_js_defer_files($tag)
-	{
-		$tbt_assets = apply_filters('tbt_public_assets_enqueue',true);
+	function travel_booking_toolkit_js_defer_files( $tag ) {
+		$tbt_assets = apply_filters( 'tbt_public_assets_enqueue', true );
 
-		if( is_admin() || $tbt_assets == true ) return $tag;
-		
-		$async_files = apply_filters( 'travel_booking_toolkit_js_async_files', array( 
-	        plugin_dir_url( __FILE__ ) . 'js/travel-booking-toolkit-public.min.js',
-	        plugin_dir_url( __FILE__ ) . 'js/fontawesome/all.min.js',
-	        plugin_dir_url( __FILE__ ) . 'js/fontawesome/v4-shims.min.js'	
-		 ) );
-		
+		if ( is_admin() || $tbt_assets == true ) {
+			return $tag;
+		}
+
+		$async_files = apply_filters(
+			'travel_booking_toolkit_js_async_files',
+			array(
+				plugin_dir_url( __FILE__ ) . 'js/travel-booking-toolkit-public.min.js',
+				plugin_dir_url( __FILE__ ) . 'js/fontawesome/all.min.js',
+				plugin_dir_url( __FILE__ ) . 'js/fontawesome/v4-shims.min.js',
+			)
+		);
+
 		$add_async = false;
-		foreach( $async_files as $file ){
-			if( strpos( $tag, $file ) !== false ){
+		foreach ( $async_files as $file ) {
+			if ( strpos( $tag, $file ) !== false ) {
 				$add_async = true;
 				break;
 			}
 		}
 
-		if( $add_async ) $tag = str_replace( ' src', ' defer="defer" src', $tag );
+		if ( $add_async ) {
+			$tag = str_replace( ' src', ' defer="defer" src', $tag );
+		}
 
 		return $tag;
-		
 	}
-
 }

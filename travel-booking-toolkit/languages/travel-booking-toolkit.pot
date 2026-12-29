@@ -2,9 +2,9 @@
 # This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Travel Booking Toolkit 1.2.7\n"
+"Project-Id-Version: Travel Booking Toolkit 1.2.8\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-22 06:08:30+00:00\n"
+"POT-Creation-Date: 2026-12-29 06:17:46+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -19,11 +19,11 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: grunt-wp-i18n 1.0.3\n"
 
-#: includes/class-travel-booking-toolkit-customizer.php:448
+#: includes/class-travel-booking-toolkit-customizer.php:476
 msgid "3"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:449
+#: includes/class-travel-booking-toolkit-customizer.php:477
 msgid "6"
 msgstr ""
 
@@ -43,228 +43,228 @@ msgstr ""
 msgid "1021"
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:104
+#: admin/class-travel-booking-toolkit-admin.php:102
 msgid "Are you sure?"
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:107
+#: admin/class-travel-booking-toolkit-admin.php:108
 #: includes/class-travel-booking-toolkit-functions.php:464
 msgid "Upload"
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:108
+#: admin/class-travel-booking-toolkit-admin.php:109
 #: includes/class-travel-booking-toolkit-functions.php:466
 msgid "Change"
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:109
+#: admin/class-travel-booking-toolkit-admin.php:110
 #: includes/class-travel-booking-toolkit-functions.php:483
 msgid "Please upload valid image file."
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:114
+#: admin/class-travel-booking-toolkit-admin.php:119
 msgid "Are you sure you want to delete this Contact?"
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:123
-#: includes/widgets/widget-client-logo.php:152
-#: includes/widgets/widget-cta.php:257
-#: includes/widgets/widget-icon-text.php:142
-#: includes/widgets/widget-image-text.php:135
+#: admin/class-travel-booking-toolkit-admin.php:133
+#: includes/widgets/widget-client-logo.php:150
+#: includes/widgets/widget-cta.php:272
+#: includes/widgets/widget-icon-text.php:149
+#: includes/widgets/widget-image-text.php:142
 msgid "Upload Image"
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:130
-#: includes/widgets/widget-client-logo.php:153
+#: admin/class-travel-booking-toolkit-admin.php:140
+#: includes/widgets/widget-client-logo.php:152
 msgid "Featured Link"
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:184
+#: admin/class-travel-booking-toolkit-admin.php:194
 msgid "WP Travel Engine - Group Discount"
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:188
+#: admin/class-travel-booking-toolkit-admin.php:198
 msgid "WP Travel Engine - Trip Reviews"
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:192
+#: admin/class-travel-booking-toolkit-admin.php:202
 msgid " WP Travel Engine - Trip Fixed Starting Dates"
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:198
+#: admin/class-travel-booking-toolkit-admin.php:208
 msgid "Travel Booking Theme"
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:198
+#: admin/class-travel-booking-toolkit-admin.php:208
 msgid "supports following plugins."
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:198
+#: admin/class-travel-booking-toolkit-admin.php:208
 msgid "In order to achieve full functioning of theme like in our demo site, please"
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:198
+#: admin/class-travel-booking-toolkit-admin.php:208
 msgid "Install and Active"
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:198
+#: admin/class-travel-booking-toolkit-admin.php:208
 msgid "these recommended plugins."
 msgstr ""
 
-#: admin/class-travel-booking-toolkit-admin.php:198
+#: admin/class-travel-booking-toolkit-admin.php:208
 msgid "Dismiss"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:22
-#: includes/class-travel-booking-toolkit-customizer.php:49
+#: includes/class-travel-booking-toolkit-customizer.php:23
+#: includes/class-travel-booking-toolkit-customizer.php:51
 #: public/partials/travel-booking-toolkit-partials.php:18
 #: public/sections/popular.php:11
 msgid "Popular Packages"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:40
+#: includes/class-travel-booking-toolkit-customizer.php:42
 msgid "Enable Popular Packages Section"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:58
-#: includes/class-travel-booking-toolkit-customizer.php:332
-#: includes/class-travel-booking-toolkit-customizer.php:605
-#: includes/class-travel-booking-toolkit-customizer.php:880
-#: includes/class-travel-booking-toolkit-customizer.php:1131
-#: includes/travel-muni/customizer/home/activity.php:56
-#: includes/travel-muni/customizer/home/cta.php:56
-#: includes/travel-muni/customizer/home/destination.php:56
-#: includes/travel-muni/customizer/home/popular.php:56
-#: includes/travel-muni/customizer/home/special.php:58
-#: includes/travel-muni/customizer/home/testimonials.php:56
+#: includes/class-travel-booking-toolkit-customizer.php:60
+#: includes/class-travel-booking-toolkit-customizer.php:355
+#: includes/class-travel-booking-toolkit-customizer.php:643
+#: includes/class-travel-booking-toolkit-customizer.php:937
+#: includes/class-travel-booking-toolkit-customizer.php:1204
+#: includes/travel-muni/customizer/home/activity.php:58
+#: includes/travel-muni/customizer/home/cta.php:58
+#: includes/travel-muni/customizer/home/destination.php:58
+#: includes/travel-muni/customizer/home/popular.php:58
+#: includes/travel-muni/customizer/home/special.php:60
+#: includes/travel-muni/customizer/home/testimonials.php:58
 msgid "Section Title"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:73
+#: includes/class-travel-booking-toolkit-customizer.php:78
 msgid ""
 "This is the best place to show your most sold and popular travel packages. "
 "You can modify this section from Appearance > Customize > Front Page "
 "Settings > Popular Packages."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:82
-#: includes/class-travel-booking-toolkit-customizer.php:356
-#: includes/class-travel-booking-toolkit-customizer.php:629
-#: includes/class-travel-booking-toolkit-customizer.php:904
-#: includes/class-travel-booking-toolkit-customizer.php:1155
-#: includes/travel-muni/customizer/home/activity.php:81
-#: includes/travel-muni/customizer/home/cta.php:79
-#: includes/travel-muni/customizer/home/destination.php:80
-#: includes/travel-muni/customizer/home/intro.php:80
-#: includes/travel-muni/customizer/home/popular.php:80
-#: includes/travel-muni/customizer/home/special.php:82
+#: includes/class-travel-booking-toolkit-customizer.php:87
+#: includes/class-travel-booking-toolkit-customizer.php:382
+#: includes/class-travel-booking-toolkit-customizer.php:670
+#: includes/class-travel-booking-toolkit-customizer.php:964
+#: includes/class-travel-booking-toolkit-customizer.php:1231
+#: includes/travel-muni/customizer/home/activity.php:85
+#: includes/travel-muni/customizer/home/cta.php:84
+#: includes/travel-muni/customizer/home/destination.php:85
+#: includes/travel-muni/customizer/home/intro.php:89
+#: includes/travel-muni/customizer/home/popular.php:85
+#: includes/travel-muni/customizer/home/special.php:87
 msgid "Section Description"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:107
+#: includes/class-travel-booking-toolkit-customizer.php:118
 msgid "We recommend to choose all the options here for a flawless design."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:125
+#: includes/class-travel-booking-toolkit-customizer.php:136
 msgid "Enable Popular Package Demo Content"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:126
+#: includes/class-travel-booking-toolkit-customizer.php:137
 msgid ""
 "If there are no Popular Package Posts selected, demo content will be "
 "displayed. Uncheck to hide demo content of this section."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:144
-#: includes/class-travel-booking-toolkit-customizer.php:673
+#: includes/class-travel-booking-toolkit-customizer.php:157
+#: includes/class-travel-booking-toolkit-customizer.php:720
 msgid ""
 "Go to Trips > Add New trips. Then you will be able to select a trip from "
 "the dropdown below."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:161
+#: includes/class-travel-booking-toolkit-customizer.php:174
 msgid "Popular Package One"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:180
+#: includes/class-travel-booking-toolkit-customizer.php:193
 msgid "Popular Package Two"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:199
+#: includes/class-travel-booking-toolkit-customizer.php:212
 msgid "Popular Package Three"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:210
-#: includes/class-travel-booking-toolkit-customizer.php:758
+#: includes/class-travel-booking-toolkit-customizer.php:223
+#: includes/class-travel-booking-toolkit-customizer.php:805
 #: public/partials/travel-booking-toolkit-partials.php:44
 #: public/partials/travel-booking-toolkit-partials.php:156
 #: public/sections/deals.php:17 public/sections/popular.php:16
 msgid "View Details"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:219
-#: includes/travel-muni/customizer/home/testimonials.php:183
+#: includes/class-travel-booking-toolkit-customizer.php:232
+#: includes/travel-muni/customizer/home/testimonials.php:188
 msgid "Read More Label"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:234
-#: includes/class-travel-booking-toolkit-customizer.php:505
+#: includes/class-travel-booking-toolkit-customizer.php:250
+#: includes/class-travel-booking-toolkit-customizer.php:536
 #: public/partials/travel-booking-toolkit-partials.php:57
 #: public/partials/travel-booking-toolkit-partials.php:120
 #: public/sections/featured-trip.php:16 public/sections/popular.php:17
 msgid "View All Packages"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:243
-#: includes/class-travel-booking-toolkit-customizer.php:791
-#: includes/class-travel-booking-toolkit-customizer.php:1042
+#: includes/class-travel-booking-toolkit-customizer.php:259
+#: includes/class-travel-booking-toolkit-customizer.php:841
+#: includes/class-travel-booking-toolkit-customizer.php:1108
 msgid "View All Label"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:266
-#: includes/class-travel-booking-toolkit-customizer.php:814
-#: includes/class-travel-booking-toolkit-customizer.php:1065
+#: includes/class-travel-booking-toolkit-customizer.php:285
+#: includes/class-travel-booking-toolkit-customizer.php:867
+#: includes/class-travel-booking-toolkit-customizer.php:1134
 msgid "View All URL"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:283
-#: includes/class-travel-booking-toolkit-customizer.php:556
-#: includes/class-travel-booking-toolkit-customizer.php:831
-#: includes/class-travel-booking-toolkit-customizer.php:1082
-#: includes/class-travel-booking-toolkit-customizer.php:1366
-#: includes/travel-muni/customizer/home/activity.php:137
-#: includes/travel-muni/customizer/home/destination.php:138
-#: includes/travel-muni/customizer/home/popular.php:137
-#: includes/travel-muni/customizer/home/special.php:138
+#: includes/class-travel-booking-toolkit-customizer.php:304
+#: includes/class-travel-booking-toolkit-customizer.php:592
+#: includes/class-travel-booking-toolkit-customizer.php:886
+#: includes/class-travel-booking-toolkit-customizer.php:1153
+#: includes/class-travel-booking-toolkit-customizer.php:1450
+#: includes/travel-muni/customizer/home/activity.php:143
+#: includes/travel-muni/customizer/home/destination.php:143
+#: includes/travel-muni/customizer/home/popular.php:143
+#: includes/travel-muni/customizer/home/special.php:145
 msgid "Instructions"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:287
-#: includes/class-travel-booking-toolkit-customizer.php:560
-#: includes/travel-muni/customizer/home/activity.php:141
-#: includes/travel-muni/customizer/home/destination.php:142
-#: includes/travel-muni/customizer/home/popular.php:141
-#: includes/travel-muni/customizer/home/special.php:142
+#: includes/class-travel-booking-toolkit-customizer.php:308
+#: includes/class-travel-booking-toolkit-customizer.php:596
+#: includes/travel-muni/customizer/home/activity.php:147
+#: includes/travel-muni/customizer/home/destination.php:147
+#: includes/travel-muni/customizer/home/popular.php:147
+#: includes/travel-muni/customizer/home/special.php:149
 msgid ""
 "Please install the recommended plugin \"WP Travel Engine\" for setting of "
 "this section."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:296
+#: includes/class-travel-booking-toolkit-customizer.php:318
 msgid "Featured Section"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:314
+#: includes/class-travel-booking-toolkit-customizer.php:337
 msgid "Enable Feature Trip Section"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:323
+#: includes/class-travel-booking-toolkit-customizer.php:346
 #: public/partials/travel-booking-toolkit-partials.php:84
 #: public/sections/featured-trip.php:10
 msgid "Featured Trip"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:347
+#: includes/class-travel-booking-toolkit-customizer.php:373
 #: public/sections/featured-trip.php:11
 msgid ""
 "This is the best place to show your other travel packages. You can modify "
@@ -272,84 +272,84 @@ msgid ""
 "Section."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:382
+#: includes/class-travel-booking-toolkit-customizer.php:411
 msgid "Enable Featured Demo Content"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:383
+#: includes/class-travel-booking-toolkit-customizer.php:412
 msgid ""
 "If there is no Featured Trip Category selected, demo content will be "
 "displayed. Uncheck to hide demo content of this section."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:400
+#: includes/class-travel-booking-toolkit-customizer.php:429
 msgid "Choose Trips From"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:404
+#: includes/class-travel-booking-toolkit-customizer.php:433
 msgid "Featured Trip Category"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:405
+#: includes/class-travel-booking-toolkit-customizer.php:434
 msgid "Latest Trips"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:422
+#: includes/class-travel-booking-toolkit-customizer.php:451
 msgid "Choose Featured Trip Category"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:423
+#: includes/class-travel-booking-toolkit-customizer.php:452
 msgid ""
 "Go to Trips > Activities and add. Then you will be able to select a trip "
 "activities from the dropdown."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:444
+#: includes/class-travel-booking-toolkit-customizer.php:472
 msgid "No. of Trips"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:468
+#: includes/class-travel-booking-toolkit-customizer.php:496
 msgid "Latest Trip #%1$s"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:481
+#: includes/class-travel-booking-toolkit-customizer.php:509
 #: public/partials/travel-booking-toolkit-partials.php:108
 #: public/sections/featured-trip.php:15
 msgid "View Detail"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:490
-#: includes/class-travel-booking-toolkit-customizer.php:767
+#: includes/class-travel-booking-toolkit-customizer.php:518
+#: includes/class-travel-booking-toolkit-customizer.php:814
 msgid "Read More label"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:514
+#: includes/class-travel-booking-toolkit-customizer.php:545
 msgid "View All label"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:537
+#: includes/class-travel-booking-toolkit-customizer.php:571
 msgid "View All Url"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:538
+#: includes/class-travel-booking-toolkit-customizer.php:572
 msgid "Please insert custom url link to show all trips."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:569
+#: includes/class-travel-booking-toolkit-customizer.php:606
 msgid "Deals Section"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:587
+#: includes/class-travel-booking-toolkit-customizer.php:625
 msgid "Enable Deals & Discount Section"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:596
+#: includes/class-travel-booking-toolkit-customizer.php:634
 #: public/partials/travel-booking-toolkit-partials.php:132
 #: public/sections/deals.php:11
 msgid "Deals and Discounts"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:620
+#: includes/class-travel-booking-toolkit-customizer.php:661
 #: public/partials/travel-booking-toolkit-partials.php:144
 #: public/sections/deals.php:12
 msgid ""
@@ -358,62 +358,62 @@ msgid ""
 "Deals Section."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:655
+#: includes/class-travel-booking-toolkit-customizer.php:699
 msgid "Enable Deal Demo Content"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:656
+#: includes/class-travel-booking-toolkit-customizer.php:700
 msgid ""
 "If there are no Deal Post selected, demo content will be displayed. Uncheck "
 "to hide demo content of this section."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:690
+#: includes/class-travel-booking-toolkit-customizer.php:737
 msgid "Deal Post One"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:709
+#: includes/class-travel-booking-toolkit-customizer.php:756
 msgid "Deal Post Two"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:728
+#: includes/class-travel-booking-toolkit-customizer.php:775
 msgid "Deal Post Three"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:747
+#: includes/class-travel-booking-toolkit-customizer.php:794
 msgid "Deal Post Four"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:782
+#: includes/class-travel-booking-toolkit-customizer.php:832
 #: public/partials/travel-booking-toolkit-partials.php:168
 #: public/sections/deals.php:18
 msgid "View All Deals"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:835
-#: includes/class-travel-booking-toolkit-customizer.php:1086
-#: includes/class-travel-booking-toolkit-customizer.php:1370
+#: includes/class-travel-booking-toolkit-customizer.php:890
+#: includes/class-travel-booking-toolkit-customizer.php:1157
+#: includes/class-travel-booking-toolkit-customizer.php:1454
 msgid ""
 "Please install the recomended plugin \"WP Travel Engine\" for setting of "
 "this section."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:844
-#: includes/travel-muni/customizer/home/destination.php:14
+#: includes/class-travel-booking-toolkit-customizer.php:900
+#: includes/travel-muni/customizer/home/destination.php:13
 msgid "Destination Section"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:862
+#: includes/class-travel-booking-toolkit-customizer.php:919
 msgid "Enable Destination Section"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:871
+#: includes/class-travel-booking-toolkit-customizer.php:928
 #: public/partials/travel-booking-toolkit-partials.php:180
 #: public/sections/destination.php:11
 msgid "Popular Destinations"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:895
+#: includes/class-travel-booking-toolkit-customizer.php:955
 #: public/partials/travel-booking-toolkit-partials.php:192
 msgid ""
 "How the special deals and discounts to your customers here. You can "
@@ -421,112 +421,112 @@ msgid ""
 "Destination Section."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:930
-#: includes/travel-muni/customizer/home/destination.php:100
+#: includes/class-travel-booking-toolkit-customizer.php:993
+#: includes/travel-muni/customizer/home/destination.php:103
 msgid "Enable Destination Demo Content"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:931
+#: includes/class-travel-booking-toolkit-customizer.php:994
 msgid ""
 "If there are no Destination terms selected, demo content will be displayed. "
 "Uncheck to hide demo content of this section."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:948
+#: includes/class-travel-booking-toolkit-customizer.php:1014
 msgid ""
 "Go to Trips > Add New trips > Add destination. Then you will be able to "
 "select a destination from the dropdown below."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:965
+#: includes/class-travel-booking-toolkit-customizer.php:1031
 msgid "Destination One"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:984
+#: includes/class-travel-booking-toolkit-customizer.php:1050
 msgid "Destination Two"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1003
+#: includes/class-travel-booking-toolkit-customizer.php:1069
 msgid "Destination Three"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1022
+#: includes/class-travel-booking-toolkit-customizer.php:1088
 msgid "Destination Four"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1033
+#: includes/class-travel-booking-toolkit-customizer.php:1099
 #: public/partials/travel-booking-toolkit-partials.php:70
 #: public/sections/destination.php:19
 msgid "View All Destinations"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1095
+#: includes/class-travel-booking-toolkit-customizer.php:1167
 msgid "Activities Section"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1113
+#: includes/class-travel-booking-toolkit-customizer.php:1186
 msgid "Enable Activities Section"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1122
+#: includes/class-travel-booking-toolkit-customizer.php:1195
 #: public/partials/travel-booking-toolkit-partials.php:204
 #: public/sections/activities.php:11
 msgid "Browse Activities"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1146
+#: includes/class-travel-booking-toolkit-customizer.php:1222
 msgid ""
 "This is the best place to tell your visitors what travel services your "
 "company provide. You can modify this section from Appearance > Customize > "
 "Home Page Settings > Activities Section on your WordPress."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1181
-#: includes/travel-muni/customizer/home/activity.php:99
+#: includes/class-travel-booking-toolkit-customizer.php:1260
+#: includes/travel-muni/customizer/home/activity.php:103
 msgid "Enable Activities Demo Content"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1182
+#: includes/class-travel-booking-toolkit-customizer.php:1261
 msgid ""
 "If there are no Activities terms selected, demo content will be displayed. "
 "Uncheck to hide demo content of this section."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1199
+#: includes/class-travel-booking-toolkit-customizer.php:1281
 msgid ""
 "Go to Trips > Add New trips > Add activities. Then you will be able to "
 "select a activities from the dropdown below."
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1216
+#: includes/class-travel-booking-toolkit-customizer.php:1298
 msgid "Activities One"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1235
+#: includes/class-travel-booking-toolkit-customizer.php:1317
 msgid "Activities Two"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1254
+#: includes/class-travel-booking-toolkit-customizer.php:1336
 msgid "Activities Three"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1273
+#: includes/class-travel-booking-toolkit-customizer.php:1355
 msgid "Activities Four"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1292
+#: includes/class-travel-booking-toolkit-customizer.php:1374
 msgid "Activities Five"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1311
+#: includes/class-travel-booking-toolkit-customizer.php:1393
 msgid "Activities Six"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1330
+#: includes/class-travel-booking-toolkit-customizer.php:1412
 msgid "Activities Seven"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-customizer.php:1349
+#: includes/class-travel-booking-toolkit-customizer.php:1431
 msgid "Activities Eight"
 msgstr ""
 
@@ -900,13 +900,13 @@ msgstr ""
 msgid "Remove Image"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-functions.php:534
-#: includes/travel-muni/helpers.php:238
+#: includes/class-travel-booking-toolkit-functions.php:537
+#: includes/travel-muni/helpers.php:267
 msgid "Choose Category"
 msgstr ""
 
-#: includes/class-travel-booking-toolkit-functions.php:570
-#: includes/travel-muni/helpers.php:261 includes/travel-muni/helpers.php:287
+#: includes/class-travel-booking-toolkit-functions.php:574
+#: includes/travel-muni/helpers.php:291 includes/travel-muni/helpers.php:317
 msgid " -- Choose -- "
 msgstr ""
 
@@ -918,72 +918,72 @@ msgstr ""
 msgid "Add new %s"
 msgstr ""
 
-#: includes/customize-controls/repeater/class-control-repeater.php:249
+#: includes/customize-controls/repeater/class-control-repeater.php:251
 msgid "Limit: %s rows"
 msgstr ""
 
-#: includes/customize-controls/repeater/class-control-repeater.php:379
+#: includes/customize-controls/repeater/class-control-repeater.php:381
 msgid "Hex Value"
 msgstr ""
 
-#: includes/customize-controls/repeater/class-control-repeater.php:404
-#: includes/customize-controls/repeater/class-control-repeater.php:409
+#: includes/customize-controls/repeater/class-control-repeater.php:406
+#: includes/customize-controls/repeater/class-control-repeater.php:411
 msgid "No Image Selected"
 msgstr ""
 
-#: includes/customize-controls/repeater/class-control-repeater.php:414
-#: includes/customize-controls/repeater/class-control-repeater.php:479
+#: includes/customize-controls/repeater/class-control-repeater.php:416
+#: includes/customize-controls/repeater/class-control-repeater.php:481
 msgid "Remove"
 msgstr ""
 
-#: includes/customize-controls/repeater/class-control-repeater.php:415
-#: includes/customize-controls/repeater/class-control-repeater.php:419
+#: includes/customize-controls/repeater/class-control-repeater.php:417
+#: includes/customize-controls/repeater/class-control-repeater.php:421
 msgid "Add Image"
 msgstr ""
 
-#: includes/customize-controls/repeater/class-control-repeater.php:415
 #: includes/customize-controls/repeater/class-control-repeater.php:417
+#: includes/customize-controls/repeater/class-control-repeater.php:419
 msgid "Change Image"
 msgstr ""
 
-#: includes/customize-controls/repeater/class-control-repeater.php:440
-#: includes/customize-controls/repeater/class-control-repeater.php:445
+#: includes/customize-controls/repeater/class-control-repeater.php:442
+#: includes/customize-controls/repeater/class-control-repeater.php:447
 msgid "No File Selected"
 msgstr ""
 
-#: includes/customize-controls/repeater/class-control-repeater.php:451
-#: includes/customize-controls/repeater/class-control-repeater.php:455
+#: includes/customize-controls/repeater/class-control-repeater.php:453
+#: includes/customize-controls/repeater/class-control-repeater.php:457
 msgid "Add File"
 msgstr ""
 
-#: includes/customize-controls/repeater/class-control-repeater.php:451
 #: includes/customize-controls/repeater/class-control-repeater.php:453
+#: includes/customize-controls/repeater/class-control-repeater.php:455
 msgid "Change File"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/activity.php:14
+#: includes/travel-muni/customizer/home/activity.php:13
 msgid "Activity Section"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/activity.php:33
-#: includes/travel-muni/customizer/home/cta.php:33
-#: includes/travel-muni/customizer/home/destination.php:33
+#: includes/travel-muni/customizer/home/activity.php:32
+#: includes/travel-muni/customizer/home/cta.php:32
+#: includes/travel-muni/customizer/home/destination.php:32
 #: includes/travel-muni/customizer/home/intro.php:32
-#: includes/travel-muni/customizer/home/popular.php:33
-#: includes/travel-muni/customizer/home/special.php:35
-#: includes/travel-muni/customizer/home/testimonials.php:33
+#: includes/travel-muni/customizer/home/popular.php:32
+#: includes/travel-muni/customizer/home/special.php:34
+#: includes/travel-muni/customizer/home/testimonials.php:32
 msgid "Enable Section"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/activity.php:41
-#: includes/travel-muni/partials.php:202
+#: includes/travel-muni/customizer/home/activity.php:40
+#: includes/travel-muni/partials.php:215
 #: includes/travel-muni/sections/activity.php:8
 msgid "Category"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/activity.php:65
-#: includes/travel-muni/customizer/home/popular.php:65
-#: includes/travel-muni/partials.php:179 includes/travel-muni/partials.php:211
+#: includes/travel-muni/customizer/home/activity.php:67
+#: includes/travel-muni/customizer/home/popular.php:67
+#: includes/travel-muni/partials.php:191 includes/travel-muni/partials.php:224
 #: includes/travel-muni/sections/activity.php:9
 #: includes/travel-muni/sections/popular.php:9
 msgid ""
@@ -991,83 +991,83 @@ msgid ""
 "travel may originate from the Old French word travail."
 msgstr ""
 
-#: includes/travel-muni/customizer/home/activity.php:100
+#: includes/travel-muni/customizer/home/activity.php:104
 msgid ""
 "If there is no Activity selected, demo content will be displayed. Uncheck "
 "to hide demo content of this section."
 msgstr ""
 
-#: includes/travel-muni/customizer/home/activity.php:119
+#: includes/travel-muni/customizer/home/activity.php:123
 msgid "Select Activities"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/cta.php:14
+#: includes/travel-muni/customizer/home/cta.php:13
 msgid "CTA Section"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/cta.php:41
-#: includes/travel-muni/partials.php:248
+#: includes/travel-muni/customizer/home/cta.php:40
+#: includes/travel-muni/partials.php:263
 #: includes/travel-muni/sections/cta.php:8
 msgid "Why Book With Us"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/cta.php:65
-#: includes/travel-muni/partials.php:257
+#: includes/travel-muni/customizer/home/cta.php:67
+#: includes/travel-muni/partials.php:272
 #: includes/travel-muni/sections/cta.php:9
 msgid ""
 "Let your visitors know why they should trust you. You can modify this "
 "section from Appearance > Customize > Home Page Settings > Why Book with Us."
 msgstr ""
 
-#: includes/travel-muni/customizer/home/cta.php:98
+#: includes/travel-muni/customizer/home/cta.php:103
 msgid "Background Image"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/destination.php:41
-#: includes/travel-muni/partials.php:103
+#: includes/travel-muni/customizer/home/destination.php:40
+#: includes/travel-muni/partials.php:113
 #: includes/travel-muni/sections/destination.php:8
 msgid "Top Destinations"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/destination.php:65
-#: includes/travel-muni/partials.php:113
+#: includes/travel-muni/customizer/home/destination.php:67
+#: includes/travel-muni/partials.php:123
 #: includes/travel-muni/sections/destination.php:9
 msgid ""
 "For the Tours in Nepal, Trekking in Nepal, Holidays and Air Ticketing. We "
 "offer and we are committed to making your time in Nepal."
 msgstr ""
 
-#: includes/travel-muni/customizer/home/destination.php:101
+#: includes/travel-muni/customizer/home/destination.php:104
 msgid ""
 "If there is no Destinations selected, demo content will be displayed. "
 "Uncheck to hide demo content of this section."
 msgstr ""
 
-#: includes/travel-muni/customizer/home/destination.php:120
+#: includes/travel-muni/customizer/home/destination.php:123
 msgid "Select Top Destinations"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/destination.php:153
-#: includes/travel-muni/partials.php:122
+#: includes/travel-muni/customizer/home/destination.php:157
+#: includes/travel-muni/partials.php:132
 #: includes/travel-muni/sections/destination.php:11
 msgid "28+ Top Destinations"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/destination.php:168
+#: includes/travel-muni/customizer/home/destination.php:175
 msgid "Top Destination Label"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/destination.php:176
-#: includes/travel-muni/partials.php:132
+#: includes/travel-muni/customizer/home/destination.php:183
+#: includes/travel-muni/partials.php:142
 #: includes/travel-muni/sections/destination.php:12
 msgid "View All"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/destination.php:191
+#: includes/travel-muni/customizer/home/destination.php:201
 msgid "Destination View More Label"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/destination.php:208
+#: includes/travel-muni/customizer/home/destination.php:218
 msgid "Destination View More Link"
 msgstr ""
 
@@ -1076,16 +1076,16 @@ msgid "Intro Section"
 msgstr ""
 
 #: includes/travel-muni/customizer/home/intro.php:40
-#: includes/travel-muni/partials.php:65
+#: includes/travel-muni/partials.php:66
 #: includes/travel-muni/sections/intro.php:9
 msgid "Create Your Travel Booking Website with Travel Muni Theme"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/intro.php:55
+#: includes/travel-muni/customizer/home/intro.php:58
 msgid "Intro Title"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/intro.php:63
+#: includes/travel-muni/customizer/home/intro.php:66
 msgid ""
 "<p>Tell a story about your company here. You can modify this section from "
 "Appearance > Customize > Home Page Settings > About Section.</p>\n"
@@ -1095,215 +1095,215 @@ msgid ""
 "Engine, a WordPress plugin for travel booking. </p>"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/intro.php:90
-#: includes/travel-muni/partials.php:88
-#: includes/travel-muni/sections/intro.php:12
+#: includes/travel-muni/customizer/home/intro.php:99
+#: includes/travel-muni/partials.php:97
+#: includes/travel-muni/sections/intro.php:18
 msgid "Know More About Us"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/intro.php:105
+#: includes/travel-muni/customizer/home/intro.php:117
 msgid "Readmore Label"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/intro.php:123
+#: includes/travel-muni/customizer/home/intro.php:135
 msgid "Readmore Label URL"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/intro.php:141
+#: includes/travel-muni/customizer/home/intro.php:153
 msgid "Trip Advisor Code"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/popular.php:14
+#: includes/travel-muni/customizer/home/popular.php:13
 msgid "Popular Section"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/popular.php:41
-#: includes/travel-muni/partials.php:170
+#: includes/travel-muni/customizer/home/popular.php:40
+#: includes/travel-muni/partials.php:182
 #: includes/travel-muni/sections/popular.php:8
 msgid "Popular Trips"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/popular.php:98
+#: includes/travel-muni/customizer/home/popular.php:103
 msgid "Enable Popular Demo Content"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/popular.php:99
+#: includes/travel-muni/customizer/home/popular.php:104
 msgid ""
 "If there is no Popular trip selected, demo content will be displayed. "
 "Uncheck to hide demo content of this section."
 msgstr ""
 
-#: includes/travel-muni/customizer/home/popular.php:119
+#: includes/travel-muni/customizer/home/popular.php:123
 msgid "Select Popular Trips"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/popular.php:151
-#: includes/travel-muni/partials.php:188
+#: includes/travel-muni/customizer/home/popular.php:156
+#: includes/travel-muni/partials.php:200
 #: includes/travel-muni/sections/popular.php:11
 msgid "View More Trips"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/popular.php:166
+#: includes/travel-muni/customizer/home/popular.php:174
 msgid "Popular View More Label"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/popular.php:183
+#: includes/travel-muni/customizer/home/popular.php:191
 msgid "Popular View More Link"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:14
+#: includes/travel-muni/customizer/home/recommendation.php:13
 msgid "Recommendation & Associated Section"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:33
+#: includes/travel-muni/customizer/home/recommendation.php:32
 msgid "Enable Recommended Section"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:42
-#: includes/travel-muni/partials.php:271
+#: includes/travel-muni/customizer/home/recommendation.php:40
+#: includes/travel-muni/partials.php:287
 #: includes/travel-muni/sections/recommendation.php:9
 msgid "Were recommended by"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:57
+#: includes/travel-muni/customizer/home/recommendation.php:58
 msgid "Recommendation Title"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:66
-#: includes/travel-muni/partials.php:280
+#: includes/travel-muni/customizer/home/recommendation.php:67
+#: includes/travel-muni/partials.php:296
 #: includes/travel-muni/sections/recommendation.php:10
 msgid "Travel by water often provided more comfort and speed than land-travel."
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:81
+#: includes/travel-muni/customizer/home/recommendation.php:85
 msgid "Recommendation Description"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:104
+#: includes/travel-muni/customizer/home/recommendation.php:108
 msgid "Recommendation Repeater"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:108
-#: includes/travel-muni/customizer/home/recommendation.php:212
+#: includes/travel-muni/customizer/home/recommendation.php:112
+#: includes/travel-muni/customizer/home/recommendation.php:221
 msgid "Choose Image"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:112
-#: includes/travel-muni/customizer/home/recommendation.php:216
+#: includes/travel-muni/customizer/home/recommendation.php:116
+#: includes/travel-muni/customizer/home/recommendation.php:225
 msgid "Link for Image"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:117
+#: includes/travel-muni/customizer/home/recommendation.php:121
 msgid "Recommendation"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:137
+#: includes/travel-muni/customizer/home/recommendation.php:141
 msgid "Enable Associated Section"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:145
+#: includes/travel-muni/customizer/home/recommendation.php:149
 #: includes/travel-muni/sections/recommendation.php:13
 msgid "Were associated with"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:160
+#: includes/travel-muni/customizer/home/recommendation.php:167
 msgid "Associated Title"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:169
-#: includes/travel-muni/customizer/home/special.php:67
-#: includes/travel-muni/partials.php:234 includes/travel-muni/partials.php:298
+#: includes/travel-muni/customizer/home/recommendation.php:176
+#: includes/travel-muni/customizer/home/special.php:69
+#: includes/travel-muni/partials.php:248 includes/travel-muni/partials.php:314
 #: includes/travel-muni/sections/recommendation.php:14
 #: includes/travel-muni/sections/special.php:9
 msgid "The origin of the word travel is most likely lost to history."
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:185
+#: includes/travel-muni/customizer/home/recommendation.php:194
 msgid "Associated Description"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:208
+#: includes/travel-muni/customizer/home/recommendation.php:217
 msgid "Associated Repeater"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/recommendation.php:221
+#: includes/travel-muni/customizer/home/recommendation.php:230
 msgid "Associated"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/special.php:16
+#: includes/travel-muni/customizer/home/special.php:15
 msgid "Special Offer Section"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/special.php:43
-#: includes/travel-muni/partials.php:225
+#: includes/travel-muni/customizer/home/special.php:42
+#: includes/travel-muni/partials.php:239
 #: includes/travel-muni/sections/special.php:8
 msgid "Special Offers"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/special.php:100
+#: includes/travel-muni/customizer/home/special.php:105
 msgid "Enable Special Offer Demo Content"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/special.php:101
+#: includes/travel-muni/customizer/home/special.php:106
 msgid ""
 "If there is no Special Offer selected, demo content will be displayed. "
 "Uncheck to hide demo content of this section."
 msgstr ""
 
-#: includes/travel-muni/customizer/home/special.php:120
+#: includes/travel-muni/customizer/home/special.php:125
 msgid "Select Special Offers"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/testimonials.php:14
+#: includes/travel-muni/customizer/home/testimonials.php:13
 msgid "Testimonial Section"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/testimonials.php:41
-#: includes/travel-muni/partials.php:147
+#: includes/travel-muni/customizer/home/testimonials.php:40
+#: includes/travel-muni/partials.php:158
 #: includes/travel-muni/sections/testimonials.php:8
 msgid "Clients Testimonials"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/testimonials.php:65
+#: includes/travel-muni/customizer/home/testimonials.php:67
 #: includes/travel-muni/sections/testimonials.php:9
 msgid ""
 "The origin of the word travel is most likely lost to history. The term "
 "travel may originate from the old french word travail."
 msgstr ""
 
-#: includes/travel-muni/customizer/home/testimonials.php:74
+#: includes/travel-muni/customizer/home/testimonials.php:76
 msgid "Section Desc"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/testimonials.php:92
+#: includes/travel-muni/customizer/home/testimonials.php:94
 msgid "Enable Testimonial Demo Content"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/testimonials.php:93
+#: includes/travel-muni/customizer/home/testimonials.php:95
 msgid ""
 "If there is no Testimonials selected, demo content will be displayed. "
 "Uncheck to hide demo content of this section."
 msgstr ""
 
-#: includes/travel-muni/customizer/home/testimonials.php:114
+#: includes/travel-muni/customizer/home/testimonials.php:116
 msgid "Review One"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/testimonials.php:135
+#: includes/travel-muni/customizer/home/testimonials.php:137
 msgid "Review Two"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/testimonials.php:156
+#: includes/travel-muni/customizer/home/testimonials.php:158
 msgid "Review Three"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/testimonials.php:168
-#: includes/travel-muni/partials.php:156
+#: includes/travel-muni/customizer/home/testimonials.php:170
+#: includes/travel-muni/partials.php:167
 #: includes/travel-muni/sections/testimonials.php:10
 msgid "Read More Reviews"
 msgstr ""
 
-#: includes/travel-muni/customizer/home/testimonials.php:201
+#: includes/travel-muni/customizer/home/testimonials.php:206
 msgid "Testimonial Button URL"
 msgstr ""
 
@@ -1312,193 +1312,193 @@ msgstr ""
 msgid "(000) 999-656-888"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:43
+#: includes/travel-muni/customizer-settings.php:46
 msgid "Phone"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:51
+#: includes/travel-muni/customizer-settings.php:54
 #: includes/travel-muni/helpers.php:17 includes/travel-muni/partials.php:21
 msgid "Talk to an Expert (David)"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:67
+#: includes/travel-muni/customizer-settings.php:73
 msgid "Phone Label"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:68
-#: includes/travel-muni/customizer-settings.php:118
+#: includes/travel-muni/customizer-settings.php:74
+#: includes/travel-muni/customizer-settings.php:130
 msgid "This works only with the Header 5 Layout"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:77
+#: includes/travel-muni/customizer-settings.php:83
 #: includes/travel-muni/helpers.php:20 includes/travel-muni/partials.php:30
 msgid "contact@travelmuni.com"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:93
-#: includes/widgets/widget-contact.php:255
+#: includes/travel-muni/customizer-settings.php:102
+#: includes/widgets/widget-contact.php:269
 msgid "Email"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:101
+#: includes/travel-muni/customizer-settings.php:110
 #: includes/travel-muni/helpers.php:18 includes/travel-muni/partials.php:40
 msgid "Quick Questions? Email Us"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:117
+#: includes/travel-muni/customizer-settings.php:129
 msgid "Email Label"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:136
+#: includes/travel-muni/customizer-settings.php:148
 msgid "Upload Vip Image"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:147
+#: includes/travel-muni/customizer-settings.php:159
 #: includes/travel-muni/helpers.php:6 includes/travel-muni/partials.php:50
 msgid "Customize The Trip"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:163
+#: includes/travel-muni/customizer-settings.php:178
 msgid "Customizer The Trip Label"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:181
+#: includes/travel-muni/customizer-settings.php:196
 msgid "Customizer The Trip URL"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:192
+#: includes/travel-muni/customizer-settings.php:207
 msgid "Footer Bottom Settings"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:201
-#: includes/travel-muni/helpers.php:78
+#: includes/travel-muni/customizer-settings.php:216
+#: includes/travel-muni/helpers.php:82
 msgid ""
 "Travel Muni is a user-friendly, easy-to-use, and powerful travel booking "
 "WordPress theme. You can create a professional and SEO-friendly travel "
 "website using it."
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:209
+#: includes/travel-muni/customizer-settings.php:224
 msgid "Enter some description here"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:219
-#: includes/travel-muni/helpers.php:79 includes/travel-muni/partials.php:310
+#: includes/travel-muni/customizer-settings.php:234
+#: includes/travel-muni/helpers.php:83 includes/travel-muni/partials.php:326
 msgid "Call us on ..."
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:232
+#: includes/travel-muni/customizer-settings.php:250
 msgid "Enter Label For the Phones"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:242
-#: includes/travel-muni/helpers.php:80
+#: includes/travel-muni/customizer-settings.php:260
+#: includes/travel-muni/helpers.php:84
 msgid "+1 014701573"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:250
+#: includes/travel-muni/customizer-settings.php:268
 msgid "Enter Phone"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:259
-#: includes/travel-muni/helpers.php:81
+#: includes/travel-muni/customizer-settings.php:277
+#: includes/travel-muni/helpers.php:85
 msgid "+1 9990605892"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:267
+#: includes/travel-muni/customizer-settings.php:285
 msgid "Enter Whatsapp Phone Number"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:276
-#: includes/travel-muni/helpers.php:82
+#: includes/travel-muni/customizer-settings.php:294
+#: includes/travel-muni/helpers.php:86
 msgid "+1 999001573"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:284
+#: includes/travel-muni/customizer-settings.php:302
 msgid "Enter Viber Phone Number"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:295
-#: includes/travel-muni/helpers.php:83 includes/travel-muni/partials.php:304
+#: includes/travel-muni/customizer-settings.php:313
+#: includes/travel-muni/helpers.php:87 includes/travel-muni/partials.php:320
 msgid "Write us at..."
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:308
+#: includes/travel-muni/customizer-settings.php:329
 msgid "Enter Label For the Email"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:317
+#: includes/travel-muni/customizer-settings.php:338
 msgid "contact@yourdomain.com,sales@example.com"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:325
+#: includes/travel-muni/customizer-settings.php:346
 msgid "Enter Email"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:326
+#: includes/travel-muni/customizer-settings.php:347
 msgid "You can enter multiple email seperating each by comma"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:338
-#: includes/travel-muni/helpers.php:180
+#: includes/travel-muni/customizer-settings.php:359
+#: includes/travel-muni/helpers.php:194
 msgid "Payments:"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:346
+#: includes/travel-muni/customizer-settings.php:367
 msgid "Payments Label"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:366
+#: includes/travel-muni/customizer-settings.php:387
 msgid "Payments Image"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:384
+#: includes/travel-muni/customizer-settings.php:404
 msgid "Social Media Settings"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:404
+#: includes/travel-muni/customizer-settings.php:424
 msgid "Enable Social Links"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:405
+#: includes/travel-muni/customizer-settings.php:425
 msgid "Enable to show social links at header."
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:426
+#: includes/travel-muni/customizer-settings.php:446
 msgid "Social Links"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:430
+#: includes/travel-muni/customizer-settings.php:450
 msgid "Font Awesome Icon"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:431
+#: includes/travel-muni/customizer-settings.php:451
 msgid "Example: fab fa-facebook-f"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:435
-#: includes/widgets/widget-contact.php:63
-#: includes/widgets/widget-contact.php:302
+#: includes/travel-muni/customizer-settings.php:455
+#: includes/widgets/widget-contact.php:64
+#: includes/widgets/widget-contact.php:314
 msgid "Link"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:436
+#: includes/travel-muni/customizer-settings.php:456
 msgid "Example: https://facebook.com"
 msgstr ""
 
-#: includes/travel-muni/customizer-settings.php:441
+#: includes/travel-muni/customizer-settings.php:461
 msgid "links"
 msgstr ""
 
-#: includes/travel-muni/helpers.php:84
+#: includes/travel-muni/helpers.php:88
 msgid "contact@yourdomain.com, sales@example.com"
 msgstr ""
 
-#: includes/travel-muni/helpers.php:292
+#: includes/travel-muni/helpers.php:322
 msgid "No comment title"
 msgstr ""
 
-#: includes/travel-muni/partials.php:75
+#: includes/travel-muni/partials.php:79
 msgid ""
 "<p>Tell a story about your company here. You can modify this section from "
 "Appearance > Customize > Home Page Settings > About Section.</p>\n"
@@ -1508,15 +1508,15 @@ msgid ""
 "Engine, a WordPress plugin for travel booking. </p>"
 msgstr ""
 
-#: includes/travel-muni/partials.php:289
+#: includes/travel-muni/partials.php:305
 msgid "Were associated withs"
 msgstr ""
 
-#: includes/travel-muni/partials.php:316
+#: includes/travel-muni/partials.php:332
 msgid "Related Trips you might intrested in"
 msgstr ""
 
-#: includes/travel-muni/sections/intro.php:10
+#: includes/travel-muni/sections/intro.php:12
 msgid ""
 "<p>Tell a story about your company here. You can modify this section from "
 "Appearance > Customize > Home Page Settings > About Section.</p>\n"
@@ -1535,11 +1535,11 @@ msgid "A Client Logo Widget."
 msgstr ""
 
 #: includes/widgets/widget-client-logo.php:123
-#: includes/widgets/widget-contact.php:240 includes/widgets/widget-cta.php:192
-#: includes/widgets/widget-icon-text.php:118
-#: includes/widgets/widget-image-text.php:111
-#: includes/widgets/widget-recent-posts.php:145
-#: includes/widgets/widget-taxonomy-list.php:92
+#: includes/widgets/widget-contact.php:254 includes/widgets/widget-cta.php:200
+#: includes/widgets/widget-icon-text.php:125
+#: includes/widgets/widget-image-text.php:118
+#: includes/widgets/widget-recent-posts.php:164
+#: includes/widgets/widget-taxonomy-list.php:96
 msgid "Title"
 msgstr ""
 
@@ -1548,13 +1548,13 @@ msgid "Display logo in black and white"
 msgstr ""
 
 #: includes/widgets/widget-client-logo.php:135
-#: includes/widgets/widget-icon-text.php:129
-#: includes/widgets/widget-image-text.php:122
-#: includes/widgets/widget-taxonomy-list.php:118
+#: includes/widgets/widget-icon-text.php:136
+#: includes/widgets/widget-image-text.php:129
+#: includes/widgets/widget-taxonomy-list.php:123
 msgid "Open in Same Tab"
 msgstr ""
 
-#: includes/widgets/widget-client-logo.php:165
+#: includes/widgets/widget-client-logo.php:164
 msgid "Add Another Logo"
 msgstr ""
 
@@ -1566,37 +1566,37 @@ msgstr ""
 msgid "A Contact Widget"
 msgstr ""
 
-#: includes/widgets/widget-contact.php:60
-#: includes/widgets/widget-contact.php:299
+#: includes/widgets/widget-contact.php:61
+#: includes/widgets/widget-contact.php:311
 msgid "Social Icon"
 msgstr ""
 
-#: includes/widgets/widget-contact.php:62
+#: includes/widgets/widget-contact.php:63
 msgid "Search Social Icons"
 msgstr ""
 
-#: includes/widgets/widget-contact.php:245
-#: includes/widgets/widget-team-member.php:179
+#: includes/widgets/widget-contact.php:259
+#: includes/widgets/widget-team-member.php:238
 msgid "Description"
 msgstr ""
 
-#: includes/widgets/widget-contact.php:250
+#: includes/widgets/widget-contact.php:264
 msgid "Telephone"
 msgstr ""
 
-#: includes/widgets/widget-contact.php:260
+#: includes/widgets/widget-contact.php:274
 msgid "Address"
 msgstr ""
 
-#: includes/widgets/widget-contact.php:267
+#: includes/widgets/widget-contact.php:287
 msgid "Open Social Links in New Tab"
 msgstr ""
 
-#: includes/widgets/widget-contact.php:316
+#: includes/widgets/widget-contact.php:328
 msgid "Add Social Icon"
 msgstr ""
 
-#: includes/widgets/widget-contact.php:317
+#: includes/widgets/widget-contact.php:329
 msgid ""
 "Click on the above button to add social media icons. You can also change "
 "the order of the social icons."
@@ -1610,41 +1610,41 @@ msgstr ""
 msgid "A Call To Action Text Widget."
 msgstr ""
 
-#: includes/widgets/widget-cta.php:197
-#: includes/widgets/widget-icon-text.php:123
-#: includes/widgets/widget-image-text.php:116
+#: includes/widgets/widget-cta.php:205
+#: includes/widgets/widget-icon-text.php:130
+#: includes/widgets/widget-image-text.php:123
 msgid "Content"
 msgstr ""
 
-#: includes/widgets/widget-cta.php:202
+#: includes/widgets/widget-cta.php:210
 msgid "Button Alignment:"
 msgstr ""
 
-#: includes/widgets/widget-cta.php:213
+#: includes/widgets/widget-cta.php:222
 msgid "Number of Call-to-Action Buttons:"
 msgstr ""
 
-#: includes/widgets/widget-cta.php:224
+#: includes/widgets/widget-cta.php:234
 msgid "Button-1 Text"
 msgstr ""
 
-#: includes/widgets/widget-cta.php:230
+#: includes/widgets/widget-cta.php:240
 msgid "Button-1 Link"
 msgstr ""
 
-#: includes/widgets/widget-cta.php:237
+#: includes/widgets/widget-cta.php:252
 msgid "Button-2 Text"
 msgstr ""
 
-#: includes/widgets/widget-cta.php:241
+#: includes/widgets/widget-cta.php:256
 msgid "Button-2 Link"
 msgstr ""
 
-#: includes/widgets/widget-cta.php:248
+#: includes/widgets/widget-cta.php:263
 msgid "Open in new Tab"
 msgstr ""
 
-#: includes/widgets/widget-cta.php:252
+#: includes/widgets/widget-cta.php:267
 msgid "Background Color"
 msgstr ""
 
@@ -1656,21 +1656,21 @@ msgstr ""
 msgid "An Icon Text Widget."
 msgstr ""
 
-#: includes/widgets/widget-icon-text.php:133
-#: includes/widgets/widget-image-text.php:126
+#: includes/widgets/widget-icon-text.php:140
+#: includes/widgets/widget-image-text.php:133
 msgid "More Link"
 msgstr ""
 
-#: includes/widgets/widget-icon-text.php:138
-#: includes/widgets/widget-image-text.php:131
+#: includes/widgets/widget-icon-text.php:145
+#: includes/widgets/widget-image-text.php:138
 msgid "More Text"
 msgstr ""
 
-#: includes/widgets/widget-icon-text.php:144
+#: includes/widgets/widget-icon-text.php:151
 msgid "or"
 msgstr ""
 
-#: includes/widgets/widget-icon-text.php:147
+#: includes/widgets/widget-icon-text.php:154
 msgid "Icons"
 msgstr ""
 
@@ -1690,49 +1690,53 @@ msgstr ""
 msgid "A Recent Post Widget"
 msgstr ""
 
-#: includes/widgets/widget-recent-posts.php:39
-#: includes/widgets/widget-recent-posts.php:135
-#: includes/widgets/widget-recent-posts.php:198
+#: includes/widgets/widget-recent-posts.php:41
+#: includes/widgets/widget-recent-posts.php:153
+#: includes/widgets/widget-recent-posts.php:229
 msgid "Recent Posts"
 msgstr ""
 
-#: includes/widgets/widget-recent-posts.php:89
+#: includes/widgets/widget-recent-posts.php:95
 msgid "View all posts in %s"
 msgstr ""
 
-#: includes/widgets/widget-recent-posts.php:97
+#: includes/widgets/widget-recent-posts.php:103
 msgid "%1$s"
 msgstr ""
 
-#: includes/widgets/widget-recent-posts.php:119
+#: includes/widgets/widget-recent-posts.php:135
 msgid "Style One"
 msgstr ""
 
-#: includes/widgets/widget-recent-posts.php:120
+#: includes/widgets/widget-recent-posts.php:136
 msgid "Style Two"
 msgstr ""
 
-#: includes/widgets/widget-recent-posts.php:121
+#: includes/widgets/widget-recent-posts.php:137
 msgid "Style Three"
 msgstr ""
 
-#: includes/widgets/widget-recent-posts.php:150
+#: includes/widgets/widget-recent-posts.php:169
 msgid "Number of Posts"
 msgstr ""
 
-#: includes/widgets/widget-recent-posts.php:156
+#: includes/widgets/widget-recent-posts.php:175
 msgid "Show Post Thumbnail"
 msgstr ""
 
-#: includes/widgets/widget-recent-posts.php:161
+#: includes/widgets/widget-recent-posts.php:180
 msgid "Show Post Date"
 msgstr ""
 
-#: includes/widgets/widget-recent-posts.php:166
+#: includes/widgets/widget-recent-posts.php:185
 msgid "Open in New Tab"
 msgstr ""
 
-#: includes/widgets/widget-recent-posts.php:170
+#: includes/widgets/widget-recent-posts.php:189
+msgid "Thumbnail size:"
+msgstr ""
+
+#: includes/widgets/widget-recent-posts.php:198
 msgid "Layout:"
 msgstr ""
 
@@ -1744,15 +1748,15 @@ msgstr ""
 msgid "A Taxonomy List Widget"
 msgstr ""
 
-#: includes/widgets/widget-taxonomy-list.php:97
+#: includes/widgets/widget-taxonomy-list.php:101
 msgid "Number of List Items"
 msgstr ""
 
-#: includes/widgets/widget-taxonomy-list.php:104
+#: includes/widgets/widget-taxonomy-list.php:108
 msgid "Trip Category"
 msgstr ""
 
-#: includes/widgets/widget-taxonomy-list.php:106
+#: includes/widgets/widget-taxonomy-list.php:110
 msgid "Select Category"
 msgstr ""
 
@@ -1764,43 +1768,43 @@ msgstr ""
 msgid "A Team Member Widget."
 msgstr ""
 
-#: includes/widgets/widget-team-member.php:169
+#: includes/widgets/widget-team-member.php:228
 msgid "Name"
 msgstr ""
 
-#: includes/widgets/widget-team-member.php:174
+#: includes/widgets/widget-team-member.php:233
 msgid "Designation"
 msgstr ""
 
-#: includes/widgets/widget-team-member.php:185
+#: includes/widgets/widget-team-member.php:244
 msgid "Upload Photo"
 msgstr ""
 
-#: includes/widgets/widget-team-member.php:188
+#: includes/widgets/widget-team-member.php:247
 msgid "LinkedIn Profile"
 msgstr ""
 
-#: includes/widgets/widget-team-member.php:194
+#: includes/widgets/widget-team-member.php:253
 msgid "Twitter Profile"
 msgstr ""
 
-#: includes/widgets/widget-team-member.php:198
+#: includes/widgets/widget-team-member.php:257
 msgid "Facebook Profile"
 msgstr ""
 
-#: includes/widgets/widget-team-member.php:202
+#: includes/widgets/widget-team-member.php:261
 msgid "Instagram Profile"
 msgstr ""
 
-#: includes/widgets/widget-team-member.php:206
+#: includes/widgets/widget-team-member.php:265
 msgid "YouTube Profile"
 msgstr ""
 
-#: includes/widgets/widget-team-member.php:210
+#: includes/widgets/widget-team-member.php:269
 msgid "Dribbble Profile"
 msgstr ""
 
-#: includes/widgets/widget-team-member.php:214
+#: includes/widgets/widget-team-member.php:273
 msgid "Behance Profile"
 msgstr ""
 
@@ -1832,9 +1836,9 @@ msgid ""
 "Appearance > Customize > Home Page Settings > Activities Section."
 msgstr ""
 
-#: public/sections/deals.php:91 public/sections/deals.php:247
-#: public/sections/featured-trip.php:129 public/sections/featured-trip.php:270
-#: public/sections/popular.php:117 public/sections/popular.php:260
+#: public/sections/deals.php:91 public/sections/deals.php:245
+#: public/sections/featured-trip.php:127 public/sections/featured-trip.php:268
+#: public/sections/popular.php:115 public/sections/popular.php:258
 msgid "Group discount Available"
 msgstr ""
 
@@ -1843,54 +1847,54 @@ msgstr ""
 msgid "%1$d&percnt; %2$sOff%3$s"
 msgstr ""
 
-#: public/sections/deals.php:120 public/sections/featured-trip.php:110
-#: public/sections/popular.php:98
+#: public/sections/deals.php:119 public/sections/featured-trip.php:109
+#: public/sections/popular.php:97
 msgid "%1$s&percnt; %2$sOff%3$s"
 msgstr ""
 
-#: public/sections/deals.php:128 public/sections/deals.php:258
-#: public/sections/featured-trip.php:118 public/sections/featured-trip.php:266
-#: public/sections/popular.php:106 public/sections/popular.php:256
+#: public/sections/deals.php:126 public/sections/deals.php:256
+#: public/sections/featured-trip.php:116 public/sections/featured-trip.php:264
+#: public/sections/popular.php:104 public/sections/popular.php:254
 msgid "Featured"
 msgstr ""
 
-#: public/sections/deals.php:154 public/sections/featured-trip.php:166
-#: public/sections/popular.php:155
+#: public/sections/deals.php:152 public/sections/featured-trip.php:164
+#: public/sections/popular.php:153
 msgid "Day"
 msgstr ""
 
-#: public/sections/deals.php:154 public/sections/featured-trip.php:166
-#: public/sections/popular.php:155
+#: public/sections/deals.php:152 public/sections/featured-trip.php:164
+#: public/sections/popular.php:153
 msgid "Days"
 msgstr ""
 
-#: public/sections/deals.php:155 public/sections/featured-trip.php:167
-#: public/sections/popular.php:156
+#: public/sections/deals.php:153 public/sections/featured-trip.php:165
+#: public/sections/popular.php:154
 msgid "Night"
 msgstr ""
 
-#: public/sections/deals.php:155 public/sections/featured-trip.php:167
-#: public/sections/popular.php:156
+#: public/sections/deals.php:153 public/sections/featured-trip.php:165
+#: public/sections/popular.php:154
 msgid "Nights"
 msgstr ""
 
-#: public/sections/deals.php:156 public/sections/featured-trip.php:168
-#: public/sections/popular.php:157
+#: public/sections/deals.php:154 public/sections/featured-trip.php:166
+#: public/sections/popular.php:155
 msgid "Hour"
 msgstr ""
 
-#: public/sections/deals.php:156 public/sections/featured-trip.php:168
-#: public/sections/popular.php:157
+#: public/sections/deals.php:154 public/sections/featured-trip.php:166
+#: public/sections/popular.php:155
 msgid "Hours"
 msgstr ""
 
-#: public/sections/deals.php:266 public/sections/featured-trip.php:294
-#: public/sections/popular.php:284
+#: public/sections/deals.php:264 public/sections/featured-trip.php:292
+#: public/sections/popular.php:282
 msgid "5 rating"
 msgstr ""
 
-#: public/sections/deals.php:269 public/sections/featured-trip.php:297
-#: public/sections/popular.php:287
+#: public/sections/deals.php:267 public/sections/featured-trip.php:295
+#: public/sections/popular.php:285
 msgid "Next Departure"
 msgstr ""
 
@@ -1901,7 +1905,7 @@ msgid ""
 "Deals Section"
 msgstr ""
 
-#: public/sections/featured-trip.php:263 public/sections/popular.php:253
+#: public/sections/featured-trip.php:261 public/sections/popular.php:251
 msgid "Off"
 msgstr ""
 
@@ -1927,46 +1931,46 @@ msgstr ""
 msgid "https://wptravelengine.com"
 msgstr ""
 
-#: includes/travel-muni/sections/activity.php:56
+#: includes/travel-muni/sections/activity.php:63
 msgctxt "Tours"
 msgid "( %s Tour )"
 msgid_plural "( %s Tours )"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/travel-muni/sections/destination.php:61
-#: includes/travel-muni/sections/destination.php:105
+#: includes/travel-muni/sections/destination.php:75
+#: includes/travel-muni/sections/destination.php:127
 msgctxt "tours"
 msgid "(%s tour)"
 msgid_plural "(%s tours)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: public/sections/deals.php:161 public/sections/featured-trip.php:173
-#: public/sections/popular.php:162
+#: public/sections/deals.php:159 public/sections/featured-trip.php:171
+#: public/sections/popular.php:160
 msgctxt "trip duration"
 msgid "%1$d %2$s"
 msgid_plural "%1$d %3$s"
 msgstr[0] ""
 msgstr[1] ""
 
-#: public/sections/deals.php:169 public/sections/featured-trip.php:181
-#: public/sections/popular.php:170
+#: public/sections/deals.php:167 public/sections/featured-trip.php:179
+#: public/sections/popular.php:168
 msgctxt "trip duration night"
 msgid " - %1$d Night"
 msgid_plural " - %1$d Nights"
 msgstr[0] ""
 msgstr[1] ""
 
-#: public/sections/deals.php:204 public/sections/featured-trip.php:216
-#: public/sections/popular.php:205
+#: public/sections/deals.php:202 public/sections/featured-trip.php:214
+#: public/sections/popular.php:203
 msgctxt "reviews count"
 msgid "review"
 msgid_plural "reviews"
 msgstr[0] ""
 msgstr[1] ""
 
-#: public/sections/destination.php:43
+#: public/sections/destination.php:50
 msgctxt "Trip Count"
 msgid "%1$s Trip"
 msgid_plural "%1$s Trips"

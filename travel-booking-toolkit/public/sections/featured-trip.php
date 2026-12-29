@@ -102,14 +102,12 @@ if ( $title || $content || $obj->travel_booking_toolkit_is_wpte_activated() ) { 
 										if ( function_exists( 'wte_get_trip' ) ) {
 											$trip = wte_get_trip( get_the_ID() );
 											$trip->has_sale && print( '<div class="discount-amount">' . sprintf( __( '%1$d&percnt; %2$sOff%3$s', 'travel-booking-toolkit' ), $trip->sale_percentage, '<span>', '</span>' ) . '</div>' );
-										} else {
-											if ( ( isset( $meta['trip_prev_price'] ) && $meta['trip_prev_price'] ) && ( isset( $meta['sale'] ) && $meta['sale'] ) && ( isset( $meta['trip_price'] ) && $meta['trip_price'] ) ) {
+										} elseif ( ( isset( $meta['trip_prev_price'] ) && $meta['trip_prev_price'] ) && ( isset( $meta['sale'] ) && $meta['sale'] ) && ( isset( $meta['trip_price'] ) && $meta['trip_price'] ) ) {
 												$diff = (int) ( $meta['trip_prev_price'] - $meta['trip_price'] );
 												$perc = (float) ( ( $diff / $meta['trip_prev_price'] ) * 100 );
 												echo '<div class="discount-amount">';
 												printf( __( '%1$s&percnt; %2$sOff%3$s', 'travel-booking-toolkit' ), round( $perc ), '<span>', '</span>' );
 												echo '</div>';
-											}
 										}
 
 										if ( function_exists( 'wte_is_trip_featured' ) && wte_is_trip_featured( get_the_ID() ) ) :
@@ -200,7 +198,7 @@ if ( $title || $content || $obj->travel_booking_toolkit_is_wpte_activated() ) { 
 													foreach ( $comments as $comment ) {
 														$rating = get_comment_meta( $comment->comment_ID, 'stars', true );
 														$sum    = $sum + $rating;
-														$i++;
+														++$i;
 													}
 													$aggregate = $sum / $i;
 													$aggregate = round( $aggregate, 2 );

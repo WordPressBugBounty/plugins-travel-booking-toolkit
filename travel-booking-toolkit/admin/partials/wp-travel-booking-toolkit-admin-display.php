@@ -11,4 +11,3 @@
  * @package    Travel_Booking_Toolkit
  * @subpackage Travel_Booking_Toolkit/admin/partials
  */
-?>

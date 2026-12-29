@@ -501,9 +501,9 @@ class Travel_Booking_Toolkit_Dummy_Array {
 		);
 	}
 
-	 /**
-	  * Default Activities
-	  */
+	/**
+	 * Default Activities
+	 */
 	public function travel_booking_toolkit_default_activities() {
 
 		return apply_filters(
